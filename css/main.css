@@ -1,0 +1,81 @@
+ @charset "utf-8";
+
+/* 공통 */
+#wrap{min-width: 1640px; overflow-x: hidden;}
+body{font-family: "Roboto Condensed", "Noto Sans KR", sans-serif; font-size: 16px; line-height: 1.35; color: #000;}
+.inner{width: 1640px; margin: 0 auto; }
+
+/*header*/
+header{text-transform: uppercase; position: absolute; top: 0; left: 0; width: 100%; z-index: 9;}
+header .inner{display: flex; justify-content: space-between; align-items: center;}
+
+header .gnb{display: flex;}
+header .gnb > li > a{display: block; padding: 10px 30px; color: #fff; font-weight: 700; font-size: 20px;}
+
+header .btn-search{background-color: transparent; border: 0; cursor: pointer;}
+
+
+/*
+height: 100%는 그냥은 적용안됨,
+position: fixed , position:absolute 일때만 적용됨
+일반적으로 사용할때는 100vh 사용
+*/
+
+/* main 공통 */
+main section:not(:first-child){margin: 200px 0;}
+main h2{font-size: 60px; text-transform: uppercase; padding-bottom: 40px;}
+main .btn-more{text-transform: uppercase; display: inline-block; padding: 15px 50px 10px; border: 1px solid #000; font-weight: 700; transition: all 0.5s;}
+main .btn-more:hover{background-color: #000; color: #fff;}
+
+
+/*visual*/ 
+#visual h2{display: none;}
+#visual ul li{position: relative; height: 100vh;}
+#visual ul li.visual-01{background: url(../images/mv_01.jpg) no-repeat center / cover;}
+#visual ul li.visual-02{background: url(../images/mv_02.jpg) no-repeat center / cover;}
+#visual ul li .visual-txt{position: absolute; top: 50%; left: 0; transform: translateY(-50%); width: 100%; text-align: center; color: #fff; text-transform: uppercase;}
+#visual ul li .visual-txt span{font-size: 30px;}
+#visual ul li .visual-txt h3{font-size: 60px; padding: 50px 0 0;}
+#visual .swiper-button-next, #visual .swiper-button-prev{color: #fff;}
+#visual .swiper-pagination{color: #fff; bottom: 50px;}
+
+
+
+/*about*/
+#about .inner{display: flex; align-items: center; gap: 100px;}
+#about .inner > div{width: calc((100% - 100px) / 2);}
+#about .about-img img{width: 100%;}
+#about .about-txt p{font-size: 18px; letter-spacing: -1px; color: #999; padding-bottom: 20px;}
+
+
+/*artist*/
+#artist{text-align: center;}
+#artist .inner{width: 1400px;}
+#artist .artist-list{display: flex; gap: 30px; margin-bottom: 30px;}
+#artist .artist-list li{width: calc((100% - 90px) / 4); position: relative; overflow: hidden;}
+#artist .artist-list li img{width: 100%;}
+#artist .artist-list li h3{position: absolute; top: 0; left: 100%; display: flex; justify-content: center; flex-direction: column; width: 100%; height: 100%; background-color: rgba(0,0,0,0.7); color: #fff; font-size: 25px; font-weight: normal; transition: all 0.5s; opacity: 0;}
+#artist .artist-list li:hover h3{left: 0; opacity: 1;}
+#artist .artist-list li h3 span:last-child{font-size: 14px;}
+
+/*insight*/
+#insight .insight-list li img{width: 100%;}
+#insight .insight-list li .thumb{position: relative;}
+#insight .insight-list li .thumb div{position: absolute; bottom: 0; right: 0; opacity: 0.5; transition: all 0.5s;}
+#insight .insight-list li .thumb:hover div{opacity: 1;}
+#insight .btn-more{background-color: #000; color: #fff;}
+
+#insight .insight-list li dl dt{font-size: 20px; padding: 20px 0 10px;}
+#insight .insight-list li dl dd:nth-of-type(1){color: #cbb390;}
+#insight .insight-list li dl dt:nth-of-type(2){color: #999;}
+
+
+/*footer*/
+footer{background-color: #75644c; color: rgba(255,255,255,0.8); text-align: center;}
+footer .inner{padding: 50px 5%;}
+footer address{line-height: 2; padding: 20px 0 0;}
+footer address span:nth-of-type(2n-1){opacity: 0.5;}
+footer address span:nth-of-type(2n){display: inline-block; padding: 0 16px 0 8px;}
+footer .copy{background-color: #000; text-align: center; padding: 20px 0;}
+
+
